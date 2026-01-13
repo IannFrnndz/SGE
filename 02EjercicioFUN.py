@@ -1,0 +1,1 @@
+# Escribe por pantalla una funcion que pida por pantalla la distancia y la velocidad de un movil para calcular el tiempo de viaje
